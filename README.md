@@ -39,14 +39,5 @@ and the missing values).
 ## File
 - `AI_Learning_Lab_EDA.ipynb`: my notebook with code, charts and output
 
-## What I learned
-Data is never clean in real life. EDA shows these problems before we build any model.
-
-## What's next
-I will clean this data (remove duplicates, fix the text, handle missing values),
-and then add more checks like describe(), a histogram and a box plot.
-
-## File
-- `AI_Learning_Lab_EDA.ipynb`: my notebook with code and output
 ## Author
 Durga Bhavani, Java developer (3.6 years) moving into AI/ML. Course: AI & ML, IIT Patna.
