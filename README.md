@@ -1,4 +1,3 @@
- # AI Learning Lab EDA
 # AI Learning Lab: My First EDA
 
 I worked as a Java developer for 3.6 years. Now I'm learning AI and ML at IIT Patna.
